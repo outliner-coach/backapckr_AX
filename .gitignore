@@ -1,0 +1,66 @@
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# Dependencies
+node_modules/
+
+# IDE
+.idea/
+.vscode/
+.cursor/
+.agent/
+.agents/
+.claude/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+npm-debug.log*
+
+# Temp files
+*.tmp
+*.temp
+
+# ===== 내부 문서 (공개 제외) =====
+CLAUDE.md
+강의개요.md
+발표개요.md
+강의 요청서.md
+script.md
+convert_to_pptx.py
+백패커_AX_세미나.pptx
+
+# 내부 보고서 / 참고자료
+reference/*.md
+reference/*.pdf
+reference/pics/picture_list.md
+
+# 세션 회의록
+session_notes/
+
+# 코딩에이전트 강의 소스코드
+codingagent lecture/
+
+# 미사용 로고/이미지 (PPT 추출물)
+logos/base64_logos.txt
+logos/page*
+logos/rendered_*
+logos/bottom_*
+logos/p1_*
+logos/p5_*
+logos/*_dark.png
+logos/reference/
+
+# 미참조 이미지
+reference/pics/먼저온미래.jpg
+reference/pics/유발하라리.png
+
+# 스크린샷
+스크린샷*
